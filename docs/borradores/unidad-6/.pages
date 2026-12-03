@@ -1,0 +1,18 @@
+
+nav:
+  - index.md
+  - 1. Introducción a HTML: introduccion.md
+  - 2. Estructura de un documento: estructura-documento.md
+  - 3. Texto, listas y entidades: texto-listas.md
+  - 4. Enlaces e imágenes: enlaces-imagenes.md
+  - 5. Tablas: tablas.md
+  - 6. Estructura semántica: semantica.md
+  - 7. Formularios: formularios.md
+  - 8. Multimedia y contenido incrustado: multimedia.md
+  - 9. Buenas prácticas y accesibilidad: buenas-practicas.md
+  - 10. Actividades voluntarias:
+    - 10.1 Texto, enlaces e imágenes: actividades-voluntarias-texto.md
+    - 10.2 Tablas: actividades-voluntarias-tablas.md
+    - 10.3 Formularios: actividades-voluntarias-formularios.md
+  - 11. Actividades evaluables: actividades-evaluables-html.md
+
